@@ -6,7 +6,7 @@ game by game (builds, emblems, talents, the full item sequence), buy venue
 tickets with QRIS, bank virtual account or crypto, search everything, and get
 match reminders. It installs as a PWA on Android, iOS and desktop.
 
-- **Live site:** https://thumbz-next-client.vercel.app
+- **Live site:** https://thumbz-next.vercel.app
 - **API:** [`thumbz-server`](../thumbz-server). Its contract,
   `thumbz-server/docs/API-CONTRACT.md`, is the boundary; types are generated
   from its OpenAPI document (`npm run gen:api`).
